@@ -1,4 +1,4 @@
-# Installing on Conda
+# Installing with Anaconda
 
 ```
 conda install pytorch -c pytorch
