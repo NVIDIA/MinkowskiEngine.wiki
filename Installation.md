@@ -1,4 +1,13 @@
-# Installing with Anaconda
+# Installing the Minkowski Engine
+
+## System Python
+
+```
+sudo apt install libopenblas-dev
+pip install MinkowskiEngine
+```
+
+## With Anaconda
 
 ```
 conda install pytorch -c pytorch
