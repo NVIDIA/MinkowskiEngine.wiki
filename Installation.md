@@ -7,6 +7,22 @@ sudo apt install libopenblas-dev
 pip install MinkowskiEngine
 ```
 
+### From the Source
+
+```
+sudo apt install libopenblas-dev
+git clone https://github.com/StanfordVL/MinkowskiEngine.git
+cd MinkowskiEngine
+python setup.py install
+```
+
+If you have multiple python versions and want to specify the version, define an environment variable to install the Minkowski Engine on the specified version.
+
+```
+export PYTHON=python3.7
+$PYTHON setup.py install
+```
+
 ## With Anaconda
 
 ```
