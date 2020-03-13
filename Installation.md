@@ -33,6 +33,14 @@ cd MinkowskiEngine
 python setup.py install --blas=mkl
 ```
 
+## Specifying BLAS directory
+
+```
+export BLAS_INCLUDE_DIRS=$OPENBLAS_ROOT/include/
+export BLAS_LIBRARY_DIRS=$OPENBLAS_ROOT/lib/
+python setup.py install --blas=openblas
+```
+
 ## With Docker
 
 https://github.com/StanfordVL/MinkowskiEngine/issues/88
