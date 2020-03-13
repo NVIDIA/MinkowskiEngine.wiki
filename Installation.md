@@ -26,8 +26,8 @@ $PYTHON setup.py install
 ## With Anaconda
 
 ```
+conda install mkl mkl-include -c intel
 conda install pytorch -c pytorch
-conda install mkl-include
 git clone https://github.com/StanfordVL/MinkowskiEngine.git
 cd MinkowskiEngine
 python setup.py install --blas=mkl
