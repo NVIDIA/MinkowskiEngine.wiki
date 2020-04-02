@@ -41,6 +41,15 @@ export BLAS_LIBRARY_DIRS=$OPENBLAS_ROOT/lib/
 python setup.py install --blas=openblas
 ```
 
+## Specifying CXX
+
+### /usr/local/cuda/include/crt/host_config.h:138:2: error: #error -- unsupported GNU version! gcc versions later than 8 are not supported!
+
+```
+sudo apt install g++-8
+export CXX=gcc-8; python setup.py install
+```
+
 ## With Docker
 
 https://github.com/StanfordVL/MinkowskiEngine/issues/88
