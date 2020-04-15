@@ -50,6 +50,16 @@ sudo apt install g++-8
 export CXX=gcc-8; python setup.py install
 ```
 
+## Possible compilation error with torch 1.4
+
+In a very rare case, you might get compilation errors 
+
+```
+error: cannot call member function `void std::basic_string<_CharT, _Traints, _Alloc>::_Rep::_M_set_sharable() ....` without object
+```
+
+[2020-04-15] Using torch 1.3.1 solved a problem
+
 ## With Docker
 
 https://github.com/StanfordVL/MinkowskiEngine/issues/88
