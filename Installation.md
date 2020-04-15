@@ -58,7 +58,7 @@ In a very rare case, you might get compilation errors
 error: cannot call member function `void std::basic_string<_CharT, _Traints, _Alloc>::_Rep::_M_set_sharable() ....` without object
 ```
 
-[2020-04-15] Using torch 1.3.1 solved the issue, but it is unclear what exactly caused the problem.
+[2020-04-15] Got a report that using torch 1.3.1 solved the issue, but it is unclear what exactly caused the problem.
 
 ## With Docker
 
