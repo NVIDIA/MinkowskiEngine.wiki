@@ -60,6 +60,15 @@ error: cannot call member function `void std::basic_string<_CharT, _Traints, _Al
 
 [2020-04-15] Got a report that using torch 1.3.1 solved the issue, but it is unclear what exactly caused the problem.
 
+
+## Compilation error with GCC < 7
+
+```
+error: invalid static_cast from type ‘const torch::OrderedDict<std::basic_string<char>, at::Tensor>’ to type ‘torch::OrderedDict<std::basic_string<char>, at::Tensor>&
+```
+
+A related issue can be found at [#124](https://github.com/StanfordVL/MinkowskiEngine/issues/124)
+
 ## With Docker
 
 https://github.com/StanfordVL/MinkowskiEngine/issues/88
