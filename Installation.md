@@ -67,7 +67,7 @@ error: cannot call member function `void std::basic_string<_CharT, _Traints, _Al
 error: invalid static_cast from type ‘const torch::OrderedDict<std::basic_string<char>, at::Tensor>’ to type ‘torch::OrderedDict<std::basic_string<char>, at::Tensor>&
 ```
 
-To install g++ > 6
+To install g++ > 6, https://linuxize.com/post/how-to-install-gcc-compiler-on-ubuntu-18-04/
 
 ```
 sudo apt install software-properties-common
