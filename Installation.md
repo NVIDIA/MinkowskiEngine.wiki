@@ -67,6 +67,15 @@ error: cannot call member function `void std::basic_string<_CharT, _Traints, _Al
 error: invalid static_cast from type ‘const torch::OrderedDict<std::basic_string<char>, at::Tensor>’ to type ‘torch::OrderedDict<std::basic_string<char>, at::Tensor>&
 ```
 
+To install g++ > 6
+
+```
+sudo apt install software-properties-common
+sudo add-apt-repository ppa:ubuntu-toolchain-r/test
+sudo apt update
+sudo apt install g++-7
+```
+
 A related issue can be found at [#124](https://github.com/StanfordVL/MinkowskiEngine/issues/124)
 
 ## With Docker
