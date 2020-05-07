@@ -7,13 +7,11 @@ sudo apt install libopenblas-dev
 pip install MinkowskiEngine
 ```
 
-### From the Source
+## From the Source
 
 ```
 sudo apt install libopenblas-dev
-git clone https://github.com/StanfordVL/MinkowskiEngine.git
-cd MinkowskiEngine
-python setup.py install
+pip install -U git+https://github.com/StanfordVL/MinkowskiEngine
 ```
 
 If you have multiple python versions and want to specify the version, define an environment variable to install the Minkowski Engine on the specified version.
@@ -23,6 +21,22 @@ export PYTHON=python3.7
 $PYTHON setup.py install
 ```
 
+## Installation options
+
+```
+pip install -U git+https://github.com/StanfordVL/MinkowskiEngine \
+                           \ # if you want to force cuda installation
+                           --install-option="--force_cuda" \
+                           \ # if you want to force no cuda installation. force_cuda supercedes cpu_only
+                           --install-option="--cpu_only" \
+                           \ # optional when torch fails to find cuda_home.
+                           --install-option="--cuda_home=<cuda_home>" \
+                           \ # override to openblas, atlas, mkl, blas
+                           --install-option="--blas=<blas>" \
+                           \ # blas include and library path if default ones fail
+                           --install-option="--blas_include_dirs=<csv>" \
+                           --install-option="--blas_library_dirs=<csv>"
+```
 ## With Anaconda
 
 ```
