@@ -37,6 +37,7 @@ pip install -U git+https://github.com/StanfordVL/MinkowskiEngine \
                            --install-option="--blas_include_dirs=<csv>" \
                            --install-option="--blas_library_dirs=<csv>"
 ```
+
 ## With Anaconda
 
 ```
@@ -47,21 +48,14 @@ cd MinkowskiEngine
 python setup.py install --blas=mkl
 ```
 
-## Specifying BLAS directory
-
-```
-export BLAS_INCLUDE_DIRS=$OPENBLAS_ROOT/include/
-export BLAS_LIBRARY_DIRS=$OPENBLAS_ROOT/lib/
-python setup.py install --blas=openblas
-```
 
 ## Specifying CXX
 
 ### /usr/local/cuda/include/crt/host_config.h:138:2: error: #error -- unsupported GNU version! gcc versions later than 8 are not supported!
 
 ```
-sudo apt install g++-8
-export CXX=gcc-8; python setup.py install
+sudo apt install g++-7
+export CXX=gcc-7; python setup.py install
 ```
 
 ## Possible compilation error with torch 1.4
@@ -94,4 +88,5 @@ A related issue can be found at [#124](https://github.com/StanfordVL/MinkowskiEn
 
 ## With Docker
 
+https://github.com/StanfordVL/MinkowskiEngine/issues/135
 https://github.com/StanfordVL/MinkowskiEngine/issues/88
