@@ -26,3 +26,8 @@ https://github.com/StanfordVL/MinkowskiEngine/issues/131
 # sparse quantize returning on the index
 
 https://github.com/StanfordVL/MinkowskiEngine/issues/127
+
+
+# Labels for strided sparse tensors such as FCN
+
+https://github.com/StanfordVL/MinkowskiEngine/issues/111
