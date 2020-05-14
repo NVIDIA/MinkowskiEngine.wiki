@@ -26,6 +26,7 @@ $PYTHON setup.py install
 ## Installation options
 
 ```
+# export CXX=g++-7; If you have an older version of GCC.
 pip install -U git+https://github.com/StanfordVL/MinkowskiEngine \
                            \ # if you want to force cuda installation
                            --install-option="--force_cuda" \
