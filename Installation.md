@@ -16,6 +16,14 @@ pip install -U git+https://github.com/StanfordVL/MinkowskiEngine
 # export CXX=g++-7; pip install git+https://github.com/StanfordVL/MinkowskiEngine
 ```
 
+## Specifying the compiler
+
+Use the environment variable `CXX` to control the compiler.
+
+```
+export CXX=g++-7; pip install git+https://github.com/StanfordVL/MinkowskiEngine
+```
+
 If you have multiple python versions and want to specify the version, define an environment variable to install the Minkowski Engine on the specified version.
 
 ```
