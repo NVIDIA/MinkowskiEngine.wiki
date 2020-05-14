@@ -12,6 +12,8 @@ pip install MinkowskiEngine
 ```
 sudo apt install libopenblas-dev
 pip install -U git+https://github.com/StanfordVL/MinkowskiEngine
+# If it gives you "Unsupported GNU version!" use
+# export CXX=g++-7; pip install git+https://github.com/StanfordVL/MinkowskiEngine
 ```
 
 If you have multiple python versions and want to specify the version, define an environment variable to install the Minkowski Engine on the specified version.
