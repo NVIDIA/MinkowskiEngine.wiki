@@ -97,6 +97,20 @@ sudo apt install g++-7
 
 A related issue can be found at [#124](https://github.com/StanfordVL/MinkowskiEngine/issues/124)
 
+##  basic_string error
+
+```
+    /usr/include/c++/7/bits/basic_string.tcc:1067:16: error: cannot call member function ‘void std::basic_string<_CharT, _Traits, _Alloc>::_Rep::_M_set_sharable() [with _CharT = char16_t; _Traits = std::char_traits<char16_t>; _Alloc = std::allocator<char16_t>]’ without object
+           __p->_M_set_sharable();
+```
+
+Use `g++-7`.
+
+```
+sudo apt install g++-7
+export CXX=g++-7; pip install MinkowskiEngine
+```
+
 ## With Docker
 
 https://github.com/StanfordVL/MinkowskiEngine/issues/135
