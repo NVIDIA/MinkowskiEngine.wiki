@@ -104,12 +104,9 @@ A related issue can be found at [#124](https://github.com/StanfordVL/MinkowskiEn
            __p->_M_set_sharable();
 ```
 
-Use `g++-7`.
+https://github.com/pytorch/vision/issues/1893
 
-```
-sudo apt install g++-7
-export CXX=g++-7; pip install MinkowskiEngine
-```
+Upgrade CUDA version >= 10.1.243
 
 ## With Docker
 
