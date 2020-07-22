@@ -10,3 +10,9 @@ Please feel free to add your papers on this list.
     - Tags: registration, representation learning, metric learning
 - [PointContrast: Unsupervised Pre-training for 3D Point Cloud Understanding, ECCV'20 spotlight](https://arxiv.org/abs/2007.10985)
     - Tags: Unsupervised learning, segmentation, detection, registration
+- [Deep Global Registration, CVPR'20 oral](https://node1.chrischoy.org/data/publications/dgr/DGR.pdf)
+    - Tags: 3D reconstruction, registration, high-dimensional convnet
+- [High-Dimensional Convolutional Networks for Geometric Pattern Recognition, CVPR'20 oral](https://node1.chrischoy.org/data/publications/highdimconvnets/highdimconvnets.pdf)
+    - Tags: pattern recognition, 2D registration, 3D registration, high-dimensional convnet
+- [Generative Sparse Detection Networks for 3D Single-shot Object Detection, ECCV'20 spotlight](https://arxiv.org/pdf/2006.12356.pdf)
+    - Tags: Generative Networks, Single-shot detection, 3D YOLO
