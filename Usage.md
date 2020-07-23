@@ -12,6 +12,9 @@
 
 # Semantic Segmentation & Instance Segmentation
 
+
+- [Scene-Recognition-in-3D, IROS'20](https://github.com/ShengyuH/Scene-Recognition-in-3D)
+    - Tags: Scene Recognition
 - [Spatial Semantic Embedding Network:Fast 3D Instance Segmentation with Deep Metric Learning, IROS'20](https://github.com/96lives/ssen)
     - Tags: Instance Segmentation, Metric Learning
 - [4D Spatio-Temporal ConvNets: Minkowski Convolutional Neural Networks, CVPR'19](https://github.com/chrischoy/SpatioTemporalSegmentation)
