@@ -22,6 +22,8 @@
     - Tags: 3D Registration, Multi-view reconstruction
 - [PointContrast: Unsupervised Pre-training for 3D Point Cloud Understanding, ECCV'20 spotlight](https://arxiv.org/abs/2007.10985)
     - Tags: Unsupervised learning, segmentation, detection, registration
+- [Deep Global Registration, CVPR'20 oral](https://node1.chrischoy.org/data/publications/dgr/DGR.pdf)
+    - Tags: 3D reconstruction, registration, high-dimensional convnet
 
 # List of all projects
 
