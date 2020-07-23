@@ -5,7 +5,7 @@
 - [PointContrast: Unsupervised Pre-training for 3D Point Cloud Understanding, ECCV'20 spotlight](https://arxiv.org/abs/2007.10985)
     - Tags: Unsupervised learning, segmentation, detection, registration
 
-# Segmentation
+# Semantic Segmentation & Instance Segmentation
 
 - [Spatial Semantic Embedding Network:Fast 3D Instance Segmentation with Deep Metric Learning, IROS'20](https://github.com/96lives/ssen)
     - Tags: Instance Segmentation, Metric Learning
