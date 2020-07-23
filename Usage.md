@@ -16,3 +16,5 @@ Please feel free to add your papers on this list.
     - Tags: pattern recognition, 2D registration, 3D registration, high-dimensional convnet
 - [Generative Sparse Detection Networks for 3D Single-shot Object Detection, ECCV'20 spotlight](https://arxiv.org/pdf/2006.12356.pdf)
     - Tags: Generative Networks, Single-shot detection, 3D YOLO
+- [Scene-Recognition-in-3D, IROS'20](https://github.com/ShengyuH/Scene-Recognition-in-3D)
+    - Tags: Scene Recognition
