@@ -1,3 +1,5 @@
+Please feel free to update this list.
+
 # Classification
 
 - [Scene-Recognition-in-3D, IROS'20](https://github.com/ShengyuH/Scene-Recognition-in-3D)
