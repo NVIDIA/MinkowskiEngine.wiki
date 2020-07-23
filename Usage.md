@@ -4,7 +4,7 @@ Please feel free to add your papers on this list.
     - Tags: Semantic Segmentation, Spatio Temporal Perception
 - [Spatial Semantic Embedding Network:Fast 3D Instance Segmentation with Deep Metric Learning, IROS2020](https://github.com/96lives/ssen)
     - Tags: Instance Segmentation, Metric Learning
-- [Learning multiview 3D point cloud registration](https://arxiv.org/abs/2001.05119)
+- [Learning multiview 3D point cloud registration, CVPR'20](https://arxiv.org/abs/2001.05119)
     - Tags: 3D Registration, Multi-view reconstruction
 - [Fully Convolutional Geometric Features, ICCV'19](https://github.com/chrischoy/FCGF)
     - Tags: registration, representation learning, metric learning
