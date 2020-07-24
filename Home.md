@@ -2,7 +2,10 @@ Welcome to the MinkowskiEngine wiki!
 Please feel free to update this page.
 
 - [Installation](https://github.com/StanfordVL/MinkowskiEngine/wiki/Installation)
-- [Usage](https://github.com/StanfordVL/MinkowskiEngine/wiki/Usage)
+
+# Projects using Minkowski Engine
+
+- Usage by category: [Usage](https://github.com/StanfordVL/MinkowskiEngine/wiki/Usage)
 - [List of Projects using Minkowski Engine](https://github.com/NVIDIA/MinkowskiEngine/wiki/List-of-Projects-using-Minkowski-Engine)
 
 # Migration Guides
