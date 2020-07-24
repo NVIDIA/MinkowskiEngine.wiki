@@ -34,6 +34,13 @@ Please feel free to update this list.
     - Tags: Unsupervised learning, segmentation, detection, registration
 - [Deep Global Registration, CVPR'20 oral](https://node1.chrischoy.org/data/publications/dgr/DGR.pdf)
     - Tags: 3D reconstruction, registration, high-dimensional convnet
+- [High-Dimensional Convolutional Networks for Geometric Pattern Recognition, CVPR'20 oral](https://node1.chrischoy.org/data/publications/highdimconvnets/highdimconvnets.pdf)
+    - Tags: pattern recognition, 2D registration, 3D registration, high-dimensional convnet
+
+# Pattern Recognition
+
+- [High-Dimensional Convolutional Networks for Geometric Pattern Recognition, CVPR'20 oral](https://node1.chrischoy.org/data/publications/highdimconvnets/highdimconvnets.pdf)
+    - Tags: pattern recognition, 2D registration, 3D registration, high-dimensional convnet
 
 # List of all projects
 
