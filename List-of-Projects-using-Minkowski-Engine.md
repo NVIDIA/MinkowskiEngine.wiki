@@ -2,7 +2,7 @@ Please feel free to add your papers on this list.
 
 - [4D Spatio-Temporal ConvNets: Minkowski Convolutional Neural Networks, CVPR'19](https://github.com/chrischoy/SpatioTemporalSegmentation)
     - Tags: Semantic Segmentation, Spatio Temporal Perception
-- [Spatial Semantic Embedding Network:Fast 3D Instance Segmentation with Deep Metric Learning, IROS'20](https://github.com/96lives/ssen)
+- [Spatial Semantic Embedding Network:Fast 3D Instance Segmentation with Deep Metric Learning, arXiv'20](https://github.com/96lives/ssen)
     - Tags: Instance Segmentation, Metric Learning
 - [Learning multiview 3D point cloud registration, CVPR'20](https://arxiv.org/abs/2001.05119)
     - Tags: 3D Registration, Multi-view reconstruction
