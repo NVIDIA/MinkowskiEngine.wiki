@@ -42,6 +42,13 @@ Please feel free to update this list.
 - [High-Dimensional Convolutional Networks for Geometric Pattern Recognition, CVPR'20 oral](https://node1.chrischoy.org/data/publications/highdimconvnets/highdimconvnets.pdf)
     - Tags: pattern recognition, 2D registration, 3D registration, high-dimensional convnet
 
+# Image Matching
+
+- [Sparse Neighbourhood Consensus Networks, ECCV'20](https://www.di.ens.fr/willow/research/sparse-ncnet/)
+    - Tags: Image matching, 4D ConvNet
+- [High-Dimensional Convolutional Networks for Geometric Pattern Recognition, CVPR'20 oral](https://node1.chrischoy.org/data/publications/highdimconvnets/highdimconvnets.pdf)
+    - Tags: pattern recognition, 2D registration, 3D registration, high-dimensional convnet
+
 # List of all projects
 
 https://github.com/NVIDIA/MinkowskiEngine/wiki/List-of-Projects-using-Minkowski-Engine
