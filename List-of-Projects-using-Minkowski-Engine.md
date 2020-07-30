@@ -18,3 +18,5 @@ Please feel free to add your papers on this list.
     - Tags: Generative Networks, Single-shot detection, 3D YOLO
 - [Scene-Recognition-in-3D, IROS'20](https://github.com/ShengyuH/Scene-Recognition-in-3D)
     - Tags: Scene Recognition, Multi-task 
+- [Sparse Neighbourhood Consensus Networks, ECCV'20](https://www.di.ens.fr/willow/research/sparse-ncnet/)
+    - Tags: Image matching, 4D ConvNet
