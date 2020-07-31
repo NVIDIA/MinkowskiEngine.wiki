@@ -32,9 +32,12 @@ sinput = ME.SparseTensor(feats.to(0), coordinates=coords.to(0))
 sinput = ME.SparseTensor(feats, coordinates=coords, device=0)
 sinput = ME.SparseTensor(feats, coordinates=coords, device=feats.device)
 ```
-## force generation
+## force creation, allow duplicate coords
 
-From v0.5, a new sparse tensor with the same tensor stride, will automatically be created without `force_create=True` argument. Instead, a coordinate map key is a pair of tensor stride and a random string, which will be automatically be randomized to create a new coordinate map.
+From v0.5, a new sparse tensor with the same tensor stride, will automatically be created without `force_creation=True` argument. Instead, a coordinate map key is a pair of tensor stride and a random string, which will be automatically populated to create a new coordinate map.
+
+Similarly, allow duplicates are no longer required since the duplicates will be automatically resolved using `quantization_mode`.
+
 
 ```
 # v0.4
