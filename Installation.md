@@ -1,5 +1,17 @@
 # Installing the Minkowski Engine
 
+## v0.5
+
+
+## From the Source
+
+```
+sudo apt install libopenblas-dev
+pip install -U git+https://github.com/NVIDIA/MinkowskiEngine
+# If it gives you "Unsupported GNU version!" use
+# export CC=g++-7; pip install git+https://github.com/StanfordVL/MinkowskiEngine
+```
+
 ## System Python
 
 ```
