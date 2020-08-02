@@ -50,6 +50,8 @@ sinput2 = ME.SparseTensor(new_feats, coordinates=new_coordinates, coordinate_man
 
 # Convolution / ConvolutionTranspose
 
+## Keywords
+
 Use the standard pytorch keywords.
 
 ```python
@@ -57,4 +59,23 @@ Use the standard pytorch keywords.
 conv = ME.MinkowskiConvolution(,... has_bias=False)
 # v0.5.x
 conv = ME.MinkowskiConvolution(,... bias=False)
+```
+
+## KernelGenerator
+
+```
+# v0.4.x
+kernel_generator = ME.KernelGenerator(
+    kernel_size=kernel_size,
+    stride=stride,
+    dilation=dilation,
+    region_type=region_type,
+    dimension=dimension)
+# v0.5.x
+kernel_generator = ME.KernelGenerator(
+    kernel_size=kernel_size,
+    kernel_stride=stride,
+    kernel_dilation=dilation,
+    region_type=region_type,
+    dimension=dimension)
 ```
