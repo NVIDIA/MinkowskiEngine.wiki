@@ -16,7 +16,6 @@ pip install -U git+https://github.com/NVIDIA/MinkowskiEngine
 ### Cloning the MinkowskiEngine git repo
 
 
-
 ```
 sudo apt install libopenblas-dev
 git clone https://github.com/NVIDIA/MinkowskiEngine
@@ -37,9 +36,9 @@ pip install MinkowskiEngine
 
 ```
 sudo apt install libopenblas-dev
-pip install -U git+https://github.com/StanfordVL/MinkowskiEngine
+pip install -U git+https://github.com/NVIDIA/MinkowskiEngine
 # If it gives you "Unsupported GNU version!" use
-# export CXX=g++-7; pip install git+https://github.com/StanfordVL/MinkowskiEngine
+# export CXX=g++-7; pip install git+https://github.com/NVIDIA/MinkowskiEngine
 ```
 
 ## Specifying the compiler
