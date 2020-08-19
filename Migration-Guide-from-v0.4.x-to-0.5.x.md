@@ -14,7 +14,8 @@ sinput = ME.SparseTensor(feats, coords=coords)
 manager = sinput.coords_man
 key = sinput.coords_key
 # v0.5.x
-sinput = ME.SparseTensor(feats, coordinates=coords)
+# sinput = ME.SparseTensor(feats, coordinates=coords)
+sinput = ME.SparseTensor(feats, coords)
 manager = sinput.coordinate_manager
 key = sinput.coordinate_map_key
 ```
@@ -30,7 +31,7 @@ sinput = ME.SparseTensor(feats, coords=coords).to(0)
 # sinput = ME.SparseTensor(feats, coordinates=coords).to(0) # throws an error. Not supported to prevent unnecessary CPU/GPU coordinate map construction
 sinput = ME.SparseTensor(feats.to(0), coordinates=coords.to(0))
 sinput = ME.SparseTensor(feats, coordinates=coords, device=0)
-sinput = ME.SparseTensor(feats, coordinates=coords, device=feats.device)
+sinput = ME.SparseTensor(feats, coords, device=feats.device)
 ```
 ## force creation, allow duplicate coords
 
