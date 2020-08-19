@@ -14,10 +14,13 @@ sinput = ME.SparseTensor(feats, coords=coords)
 manager = sinput.coords_man
 key = sinput.coords_key
 # v0.5.x
+# all of the following initializations are valid
+# sinput = ME.SparseTensor(feats, coords)
 # sinput = ME.SparseTensor(feats, coordinates=coords)
-sinput = ME.SparseTensor(feats, coords)
+sinput = ME.SparseTensor(features=feats, coordinates=coords)
 manager = sinput.coordinate_manager
 key = sinput.coordinate_map_key
+sinput2 = ME.SparseTensor(feats, coordinate_map_key=key, coordinate_manager=manager)
 ```
 
 ## CUDA acceleration
