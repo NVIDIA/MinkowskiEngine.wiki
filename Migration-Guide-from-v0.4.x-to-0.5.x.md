@@ -33,7 +33,12 @@ sinput = ME.SparseTensor(feats, coords=coords).to(0)
 # v0.5.x
 # sinput = ME.SparseTensor(feats, coordinates=coords).to(0) # throws an error. Not supported to prevent unnecessary CPU/GPU coordinate map construction
 sinput = ME.SparseTensor(feats.to(0), coordinates=coords.to(0))
+# The device keyword will override all input tensor device
 sinput = ME.SparseTensor(feats, coordinates=coords, device=0)
+sinput = ME.SparseTensor(feats.cpu(), coordinates=coords.cpu(), device=0)  # still on GPU 0
+sinput = ME.SparseTensor(feats.cuda(), coordinates=coords.cpu(), device=0)  # still on GPU 0
+sinput = ME.SparseTensor(feats.cpu(), coordinates=coords.cuda(), device=0)  # still on GPU 0
+sinput = ME.SparseTensor(feats.cuda(), coordinates=coords.cuda(), device=0)  # still on GPU 0
 sinput = ME.SparseTensor(feats, coords, device=feats.device)
 ```
 ## force creation, allow duplicate coords
