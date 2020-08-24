@@ -48,13 +48,18 @@ From v0.5, a new sparse tensor with the same tensor stride, will automatically b
 Similarly, allow duplicates are no longer required since the duplicates will be automatically resolved using `quantization_mode`.
 
 
-```
+```python
 # v0.4
 sinput = ME.SparseTensor(feats, coords=coordinates)
-sinput2 = ME.SparseTensor(new_feats, coords=new_coordinates, force_create=True, coords_man=sinput.coordinate_manager)
+sinput2 = ME.SparseTensor(new_feats,
+                          coords=new_coordinates,
+                          force_create=True,  # deprecated
+                          coords_man=sinput.coordinate_manager)
 # v0.5
 sinput = ME.SparseTensor(feats, coordinates=coordinates)
-sinput2 = ME.SparseTensor(new_feats, coordinates=new_coordinates, coordinate_manager=sinput.coordinate_manager)
+sinput2 = ME.SparseTensor(new_feats,
+                          coordinates=new_coordinates,
+                          coordinate_manager=sinput.coordinate_manager)
 ```
 
 # Convolution / ConvolutionTranspose
