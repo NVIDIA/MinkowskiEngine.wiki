@@ -74,3 +74,22 @@ conv = ME.MinkowskiConvolution(,... has_bias=False)
 # v0.5.x
 conv = ME.MinkowskiConvolution(,... bias=False)
 ```
+
+# TensorField
+
+A new data structure introduced in v0.5. The `TensorField` is a data structure for continuous samples in the high-dimensional space.
+For fluid conversion to and from SparseTensor, the MinkowskiEngine provides a few utility functions.
+
+```python
+in_tfield = ME.TensorField(feats, coords, device=device)
+# conversion to the SparseTensor
+in_stensor = in_tfield.sparse()
+# Feed forward
+out_stensor = model(in_stensor)
+# To field
+out_tfield = out_stensor.slice(in_tfield)
+```
+
+Please refer to `examples/indoor.py` for more information.
+
+## MinkowskiToSparse
