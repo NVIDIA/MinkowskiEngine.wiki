@@ -81,9 +81,9 @@ To use the generative convolution transpose proposed in the [Generative Sparse D
 
 ```python
 # v0.4.3
-convtr = ME.ConvolutionTranspose(..., generate_new_coords=True)
+convtr = ME.MinkowskiConvolutionTranspose(..., generate_new_coords=True)
 # v0.5.x
-convtr = ME.GenerativeConvolutionTranspose(...)
+convtr = ME.MinkowskiGenerativeConvolutionTranspose(...)
 ```
 
 # TensorField
