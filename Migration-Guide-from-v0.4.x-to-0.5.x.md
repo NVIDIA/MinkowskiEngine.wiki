@@ -75,6 +75,17 @@ conv = ME.MinkowskiConvolution(,... has_bias=False)
 conv = ME.MinkowskiConvolution(,... bias=False)
 ```
 
+## GenerativeConvolutionTranspose
+
+To use the generative convolution transpose proposed in the [Generative Sparse Detection Networks for 3D Single-shot Object Detection, ECCV'20, spotlight](https://arxiv.org/abs/2006.12356), use the new layer
+
+```python
+# v0.4.3
+convtr = ME.ConvolutionTranspose(..., generate_new_coords=True)
+# v0.5.x
+convtr = ME.GenerativeConvolutionTranspose(...)
+```
+
 # TensorField
 
 A new data structure introduced in v0.5. The `TensorField` is a data structure for continuous samples in the high-dimensional space.
