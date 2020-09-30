@@ -61,6 +61,19 @@ sinput2 = ME.SparseTensor(new_feats,
                           coordinates=new_coordinates,
                           coordinate_manager=sinput.coordinate_manager)
 ```
+## Algorithm
+
+From v0.5, we introduce an option to choose the backend algorithm. When you create a sparse tensor, provide the `minkowski_algorithm`. When you select `ME.MinkowskiAlgorithm.SPEED_OPTIMIZED`, the ME will consume more GPU memory and will be faster. By default, it is `ME.MinkowskiAlgorithm.MEMORY_EFFICIENT`.
+
+```python
+stensor = ME.SparseTensor(
+    features=features,
+    coordinates=coordinates,
+    minkowski_algorithm=ME.MinkowskiAlgorithm.SPEED_OPTIMIZED,
+    # minkowski_algorithm=ME.MinkowskiAlgorithm.MEMORY_EFFICIENT,
+    device=device,
+)
+```
 
 # Convolution / ConvolutionTranspose
 
