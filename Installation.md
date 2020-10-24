@@ -39,7 +39,8 @@ pip install -U ./
     "default-runtime": "nvidia" 
 }
 ```
-Make sure to restart the service after saving the file: `sudo systemctl restart docker`
+Make sure to restart the service after saving the file: `sudo systemctl restart docker`  
+
 3. Create a `Dockerfile` in a project folder with the following content:
 ```docker 
 FROM nvidia/cuda:10.2-devel
