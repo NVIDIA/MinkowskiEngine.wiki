@@ -25,6 +25,59 @@ pip install -U ./
 # export CC=g++-7; pip install -U ./
 ```
 
+### Build a Docker image with ME v0.5
+1. Install the NVIDIA Container Toolkit [link](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/install-guide.html#docker)
+2. By default, the NVIDIA Runtime is not available when running `docker build`. To mitigate this add `"default-runtime": "nvidia"` to the Docker configuration file `/etc/docker/daemon.json`.
+```json
+{
+    "runtimes": {
+        "nvidia": {
+            "path": "/usr/bin/nvidia-container-runtime",
+            "runtimeArgs": []
+         } 
+    },
+    "default-runtime": "nvidia" 
+}
+```
+3. Create a `Dockerfile` in a project folder with the following content:
+```docker 
+FROM nvidia/cuda:10.2-devel
+
+# https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/user-guide.html#dockerfiles
+# With these variables you don't have to run the final image with the --gpus argument.
+ENV NVIDIA_VISIBLE_DEVICES all
+ENV NVIDIA_DRIVER_CAPABILITIES compute,utility
+
+RUN apt update \
+    && apt install -y python3.7 python3-pip git \
+    && python3.7 -m pip install --upgrade --force pip
+
+# Required by ME
+RUN apt install -y libopenblas-dev python3.7-dev
+
+# ME installation requires this.
+RUN ln -s /usr/bin/python3.7 /usr/bin/python && ln -s /usr/bin/pip3 /usr/bin/pip
+
+# Keeps Python from generating .pyc files in the container
+ENV PYTHONDONTWRITEBYTECODE=1
+# Turns off buffering for easier container logging
+ENV PYTHONUNBUFFERED=1
+
+# Install pip requirements
+ADD requirements.txt .
+RUN python3.7 -m pip install torch
+RUN export CXX=g++-7
+RUN pip install git+https://github.com/NVIDIA/MinkowskiEngine.git@v0.5 --install-option="--blas=openblas"
+RUN python3.7 -m pip install -r requirements.txt
+```
+4. In the folder, build the image by running `docker build -t me:latest .`
+5. Start an interactive container by running: `docker run -it --rm ws` 
+
+Confirm that it worked by executing: `python -c "import MinkowskiEngine as ME; print(ME.__version__)"` and you should be greeted by the output `0.5.0b`. 
+
+
+
+
 ## System Python
 
 ```
