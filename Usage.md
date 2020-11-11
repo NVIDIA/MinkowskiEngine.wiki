@@ -36,6 +36,8 @@ Please feel free to update this list.
     - Tags: 3D reconstruction, registration, high-dimensional convnet
 - [High-Dimensional Convolutional Networks for Geometric Pattern Recognition, CVPR'20 oral](https://node1.chrischoy.org/data/publications/highdimconvnets/highdimconvnets.pdf)
     - Tags: pattern recognition, 2D registration, 3D registration, high-dimensional convnet
+- [MinkLoc3D: Point Cloud Based Large-Scale Place Recognition, WACV'21](https://arxiv.org/pdf/2011.04530.pdf)
+    - Tags: place recognition, global descriptor, point cloud, metric learning
 
 # Pattern Recognition
 
