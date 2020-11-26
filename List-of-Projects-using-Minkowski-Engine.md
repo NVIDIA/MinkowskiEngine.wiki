@@ -20,3 +20,5 @@ Please feel free to add your papers on this list.
     - Tags: Scene Recognition, Multi-task 
 - [Sparse Neighbourhood Consensus Networks, ECCV'20](https://www.di.ens.fr/willow/research/sparse-ncnet/)
     - Tags: Image matching, 4D ConvNet
+- [Deep FusionNet for Point Cloud Semantic Segmentation, ECCV'20](https://www.ecva.net/papers/eccv_2020/papers_ECCV/papers/123690630.pdf)
+    - Tags: Point Cloud Segmentation
