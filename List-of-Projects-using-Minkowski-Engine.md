@@ -22,3 +22,5 @@ Please feel free to add your papers on this list.
     - Tags: Image matching, 4D ConvNet
 - [Deep FusionNet for Point Cloud Semantic Segmentation, ECCV'20](https://www.ecva.net/papers/eccv_2020/papers_ECCV/papers/123690630.pdf)
     - Tags: Point Cloud Segmentation
+- [SparsePipe: Parallel Deep Learning for 3D Point Clouds, HIPC'20](https://bestsonny.github.io/resources/hipc.pdf)
+    - Tags: Sparse DNN, 3D point clouds, Distributed Training, Model Parallelism
