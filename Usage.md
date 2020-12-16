@@ -1,5 +1,10 @@
 Please feel free to update this list.
 
+# High Performance Computation
+
+- [SparsePipe: Parallel Deep Learning for 3D Point Clouds, HIPC'20](https://bestsonny.github.io/resources/hipc.pdf)
+    - Tags: Sparse DNN, 3D point clouds, Distributed Training, Model Parallelism
+
 # Classification
 
 - [Scene-Recognition-in-3D, IROS'20](https://github.com/ShengyuH/Scene-Recognition-in-3D)
