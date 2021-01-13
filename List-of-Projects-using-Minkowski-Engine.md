@@ -24,3 +24,5 @@ Please feel free to add your papers on this list.
     - Tags: Point Cloud Segmentation
 - [SparsePipe: Parallel Deep Learning for 3D Point Clouds, HIPC'20](https://bestsonny.github.io/resources/hipc.pdf)
     - Tags: Sparse DNN, 3D point clouds, Distributed Training, Model Parallelism
+- [Learning to Generate 3D Shapes with Generative Cellular Automata, ICLR'21](https://openreview.net/forum?id=rABUmU3ulQh)
+    - Tags: Cellular Automata, Generative Model, Shape Generation, Probabilistic Completion
