@@ -1,6 +1,6 @@
 Please feel free to update this list.
 
-# High Performance Computation
+# High Performance Computating
 
 - [SparsePipe: Parallel Deep Learning for 3D Point Clouds, HIPC'20](https://bestsonny.github.io/resources/hipc.pdf)
     - Tags: Sparse DNN, 3D Point Clouds, Distributed Training, Model Parallelism
