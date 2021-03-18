@@ -43,6 +43,8 @@ Please feel free to update this list.
     - Tags: pattern recognition, 2D registration, 3D registration, high-dimensional convnet
 - [MinkLoc3D: Point Cloud Based Large-Scale Place Recognition, WACV'21](https://arxiv.org/pdf/2011.04530.pdf)
     - Tags: place recognition, global descriptor, point cloud, metric learning
+- [PREDATOR: Registration of 3D Point Clouds with Low Overlap, CVPR'21 Oral](https://arxiv.org/abs/2011.13005)
+    - Tags: Point cloud registration, attention mechanism
 
 # Pattern Recognition
 
