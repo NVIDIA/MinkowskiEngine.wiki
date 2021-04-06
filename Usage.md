@@ -28,6 +28,10 @@ Please feel free to update this list.
     - Tags: Semantic Segmentation, Spatio Temporal Perception
 - [PointContrast: Unsupervised Pre-training for 3D Point Cloud Understanding, ECCV'20 spotlight](https://arxiv.org/abs/2007.10985)
     - Tags: Unsupervised learning, segmentation, detection, registration
+- [Bidirectional Projection Network for Cross Dimension Scene Understanding, CVPR'21 Oral](https://arxiv.org/abs/2103.14326)
+    - Tags: BPNet, Joint modeling for 2D-3D scene recognition
+
+
 
 # Feature Learning & Registration
 
