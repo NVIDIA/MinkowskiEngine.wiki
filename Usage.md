@@ -35,7 +35,7 @@ Please feel free to update this list.
 # Monocular Depth Estimation
 
 - [Sparse Auxiliary Networks for Unified Monocular Depth Prediction and Completion, CVPR'21](https://arxiv.org/abs/2103.16690)
-    - Tags: Monocular depth prediction, Monocular depth prediction
+    - Tags: Monocular depth prediction, Monocular depth completion
 
 
 # Feature Learning & Registration
