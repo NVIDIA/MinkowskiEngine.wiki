@@ -32,6 +32,11 @@ Please feel free to update this list.
     - Tags: BPNet, Joint modeling for 2D-3D scene recognition
 
 
+# Monocular Depth Estimation
+
+- [Sparse Auxiliary Networks for Unified Monocular Depth Prediction and Completion, CVPR'21](https://arxiv.org/abs/2103.16690)
+    - Tags: Monocular depth prediction, Monocular depth prediction, packnet-san 
+
 
 # Feature Learning & Registration
 
