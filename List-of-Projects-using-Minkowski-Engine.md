@@ -18,6 +18,8 @@ Please feel free to add your papers on this list.
     - Tags: Generative Networks, Single-shot detection, 3D YOLO
 - [Scene-Recognition-in-3D, IROS'20](https://github.com/ShengyuH/Scene-Recognition-in-3D)
     - Tags: Scene Recognition, Multi-task 
+- [Sparse Auxiliary Networks for Unified Monocular Depth Prediction and Completion, CVPR'21](https://arxiv.org/abs/2103.16690)
+    - Tags: Monocular depth prediction, Monocular depth prediction
 - [Sparse Neighbourhood Consensus Networks, ECCV'20](https://www.di.ens.fr/willow/research/sparse-ncnet/)
     - Tags: Image matching, 4D ConvNet
 - [Deep FusionNet for Point Cloud Semantic Segmentation, ECCV'20](https://www.ecva.net/papers/eccv_2020/papers_ECCV/papers/123690630.pdf)
