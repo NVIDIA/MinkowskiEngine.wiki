@@ -111,6 +111,16 @@ export PYTHON=python3.7
 $PYTHON setup.py install
 ```
 
+## `MAX_JOBS`
+
+To specify the number of parallel compilation jobs, set the environment variable `MAX_JOBS`.
+
+```
+export MAX_JOBS=4; python setup.py install
+export MAX_JOBS=4; pip install MinkowskiEngine
+```
+
+
 ## Installation options
 
 ```
