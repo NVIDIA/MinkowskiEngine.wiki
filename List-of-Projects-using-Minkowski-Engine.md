@@ -1,5 +1,7 @@
 Please feel free to add your papers on this list.
 
+- [A System for General In-Hand Object Re-Orientation](https://arxiv.org/abs/2111.03043)
+    - Tags: Dexterous manipulation in robotics, end-to-end training from point cloud to action
 - [4D Spatio-Temporal ConvNets: Minkowski Convolutional Neural Networks, CVPR'19](https://github.com/chrischoy/SpatioTemporalSegmentation)
     - Tags: Semantic Segmentation, Spatio Temporal Perception
 - [Spatial Semantic Embedding Network:Fast 3D Instance Segmentation with Deep Metric Learning, arXiv'20](https://github.com/96lives/ssen)
