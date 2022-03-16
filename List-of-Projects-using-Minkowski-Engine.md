@@ -30,3 +30,5 @@ Please feel free to add your papers on this list.
     - Tags: Sparse DNN, 3D point clouds, Distributed Training, Model Parallelism
 - [Learning to Generate 3D Shapes with Generative Cellular Automata, ICLR'21](https://openreview.net/forum?id=rABUmU3ulQh)
     - Tags: Cellular Automata, Generative Model, Shape Generation, Probabilistic Completion
+- [Hindsight is 20/20: Leveraging Past Traversals to Aid 3D Perception, ICLR'22](https://openreview.net/pdf?id=qsZoGvFiJn1)
+    - Tags: 3D detection with historical context
