@@ -16,6 +16,8 @@ Please feel free to update this list.
     - Tags: Generative Networks, Single-shot detection, 3D YOLO
 - [PointContrast: Unsupervised Pre-training for 3D Point Cloud Understanding, ECCV'20 spotlight](https://arxiv.org/abs/2007.10985)
     - Tags: Unsupervised learning, segmentation, detection, registration
+- [Hindsight is 20/20: Leveraging Past Traversals to Aid 3D Perception, ICLR'22](https://openreview.net/pdf?id=qsZoGvFiJn1)
+    - Tags: 3D detection with historical context
 
 # Semantic Segmentation & Instance Segmentation
 
