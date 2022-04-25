@@ -69,6 +69,10 @@ Please feel free to update this list.
 - [High-Dimensional Convolutional Networks for Geometric Pattern Recognition, CVPR'20 oral](https://node1.chrischoy.org/data/publications/highdimconvnets/highdimconvnets.pdf)
     - Tags: pattern recognition, 2D registration, 3D registration, high-dimensional convnet
 
+# Shape Completion and Medical Image Segmentation
+- [Sparse Convolutional Neural Networks for Medical Image Analysis](https://www.techrxiv.org/articles/preprint/Sparse_Convolutional_Neural_Networks_for_Medical_Image_Analysis/19137518)
+- Tags: Skull Reconstruction, Shape Completion, Shape Refinement, Super-resolution, Medical Image Segmentation
+
 # List of all projects
 
 https://github.com/NVIDIA/MinkowskiEngine/wiki/List-of-Projects-using-Minkowski-Engine
