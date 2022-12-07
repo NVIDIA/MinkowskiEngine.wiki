@@ -7,6 +7,8 @@ Please feel free to update this list.
 
 # Classification
 
+- [Adversarial methods to reduce simulation bias in neutrino interaction event filtering at Liquid Argon Time Projection Chambers, arXiv'22](https://arxiv.org/abs/2201.11009)
+    - Tags: Domain adversarial neural networks, liquid argon time projection chambers
 - [Scene-Recognition-in-3D, IROS'20](https://github.com/ShengyuH/Scene-Recognition-in-3D)
     - Tags: Scene Recognition
 
