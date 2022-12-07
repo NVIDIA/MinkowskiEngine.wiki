@@ -1,8 +1,8 @@
 Please feel free to add your papers on this list.
 
-- [Automated Segmentation of Computed Tomography Images with Submanifold Sparse Convolutional Networks](https://arxiv.org/abs/2212.02854)
+- [Automated Segmentation of Computed Tomography Images with Submanifold Sparse Convolutional Networks, arXiv'22](https://arxiv.org/abs/2212.02854)
     - Tags: Semantic segmentation, medical imaging
-- [Adversarial methods to reduce simulation bias in neutrino interaction event filtering at Liquid Argon Time Projection Chambers](https://arxiv.org/abs/2201.11009)
+- [Adversarial methods to reduce simulation bias in neutrino interaction event filtering at Liquid Argon Time Projection Chambers, arXiv'22](https://arxiv.org/abs/2201.11009)
     - Tags: Domain adversarial neural networks, liquid argon time projection chambers
 - [A System for General In-Hand Object Re-Orientation, CoRL'21 Best Paper](https://arxiv.org/abs/2111.03043)
     - Tags: Dexterous manipulation in robotics, end-to-end training from point cloud to action
