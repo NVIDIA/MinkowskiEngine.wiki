@@ -1,5 +1,7 @@
 Please feel free to add your papers on this list.
 
+- [Automated Segmentation of Computed Tomography Images with Submanifold Sparse Convolutional Networks](https://arxiv.org/abs/2212.02854)
+    - Tags: Semantic segmentation, medical imaging
 - [A System for General In-Hand Object Re-Orientation, CoRL'21 Best Paper](https://arxiv.org/abs/2111.03043)
     - Tags: Dexterous manipulation in robotics, end-to-end training from point cloud to action
 - [4D Spatio-Temporal ConvNets: Minkowski Convolutional Neural Networks, CVPR'19](https://github.com/chrischoy/SpatioTemporalSegmentation)
