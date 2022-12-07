@@ -24,7 +24,7 @@ Please feel free to update this list.
 # Semantic Segmentation & Instance Segmentation
 
 - [Automated Segmentation of Computed Tomography Images with Submanifold Sparse Convolutional Networks, arXiv'22](https://arxiv.org/abs/2212.02854)
-    - Tags: Semantic segmentation, medical imaging
+    - Tags: Semantic Segmentation, Computed Tomography, Medical Imaging, Cancer Research, Tumour Segmentation
 - [Scene-Recognition-in-3D, IROS'20](https://github.com/ShengyuH/Scene-Recognition-in-3D)
     - Tags: Scene Recognition
 - [Spatial Semantic Embedding Network:Fast 3D Instance Segmentation with Deep Metric Learning, IROS'20](https://github.com/96lives/ssen)
@@ -74,7 +74,9 @@ Please feel free to update this list.
 
 # Shape Completion & Medical Image Segmentation
 - [Sparse Convolutional Neural Networks for Medical Image Analysis](https://www.techrxiv.org/articles/preprint/Sparse_Convolutional_Neural_Networks_for_Medical_Image_Analysis/19137518)
-- Tags: Skull Reconstruction, Shape Completion, Shape Refinement, Super-resolution, Medical Image Segmentation
+    - Tags: Skull Reconstruction, Shape Completion, Shape Refinement, Super-resolution, Medical Image Segmentation
+- [Automated Segmentation of Computed Tomography Images with Submanifold Sparse Convolutional Networks, arXiv'22](https://arxiv.org/abs/2212.02854)
+    - Tags: Semantic Segmentation, Computed Tomography, Medical Imaging, Cancer Research, Tumour Segmentation
 
 # List of all projects
 
