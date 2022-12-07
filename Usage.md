@@ -21,7 +21,8 @@ Please feel free to update this list.
 
 # Semantic Segmentation & Instance Segmentation
 
-
+- [Automated Segmentation of Computed Tomography Images with Submanifold Sparse Convolutional Networks, arXiv'22](https://arxiv.org/abs/2212.02854)
+    - Tags: Semantic segmentation, medical imaging
 - [Scene-Recognition-in-3D, IROS'20](https://github.com/ShengyuH/Scene-Recognition-in-3D)
     - Tags: Scene Recognition
 - [Spatial Semantic Embedding Network:Fast 3D Instance Segmentation with Deep Metric Learning, IROS'20](https://github.com/96lives/ssen)
