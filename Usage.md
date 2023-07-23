@@ -35,6 +35,8 @@ Please feel free to update this list.
     - Tags: Unsupervised learning, segmentation, detection, registration
 - [Bidirectional Projection Network for Cross Dimension Scene Understanding, CVPR'21 Oral](https://arxiv.org/abs/2103.14326)
     - Tags: BPNet, Joint modeling for 2D-3D scene recognition
+- [Cross-Shape Attention for Part Segmentation of 3D Point Clouds, Computer Graphics Forum (Proc. SGP)'23](https://arxiv.org/abs/2003.09053)
+    - Tags: Part Segmentation, Cross-Attention, Point Cloud
 
 
 # Monocular Depth Estimation
