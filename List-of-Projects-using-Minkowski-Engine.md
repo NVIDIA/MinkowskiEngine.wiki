@@ -38,3 +38,5 @@ Please feel free to add your papers on this list.
     - Tags: 3D detection with historical context
 - [Sparse Convolutional Neural Networks for Medical Image Analysis](https://www.techrxiv.org/articles/preprint/Sparse_Convolutional_Neural_Networks_for_Medical_Image_Analysis/19137518)
     - Tags: Skull Reconstruction, Shape Completion, Shape Refinement, Super-resolution, Medical Image Segmentation
+- [Cross-Shape Attention for Part Segmentation of 3D Point Clouds, Computer Graphics Forum (Proc. SGP)'23](https://arxiv.org/abs/2003.09053)
+    - Tags: Part Segmentation, Cross-Attention, Point Cloud
