@@ -81,6 +81,11 @@ Please feel free to update this list.
     - Tags: Skull Reconstruction, Shape Completion, Shape Refinement, Super-resolution, Medical Image Segmentation
 - [Automated Segmentation of Computed Tomography Images with Submanifold Sparse Convolutional Networks, arXiv'22](https://arxiv.org/abs/2212.02854)
     - Tags: Semantic Segmentation, Computed Tomography, Medical Imaging, Cancer Research, Tumour Segmentation
+# Protein Structure as Sparse Tensor
+- [PUResNetV2.0 Tool](https://nsclbio.jbnu.ac.kr/tools/jmol)
+  [Research Article: PUResNetV2.0](https://jcheminf.biomedcentral.com/articles/10.1186/s13321-024-00865-6)
+  [GitHub Repository: PUResNetV2.0](https://github.com/jivankandel/PUResNetV2.0)
+    - Tags: Ligand Binding Site Prediction, Protein Structure, Sparse Representation
 
 # List of all projects
 
