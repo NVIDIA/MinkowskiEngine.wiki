@@ -83,8 +83,8 @@ Please feel free to update this list.
     - Tags: Semantic Segmentation, Computed Tomography, Medical Imaging, Cancer Research, Tumour Segmentation
 # Protein Structure as Sparse Tensor
 - [PUResNetV2.0 Tool](https://nsclbio.jbnu.ac.kr/tools/jmol)
-  [Research Article: PUResNetV2.0](https://jcheminf.biomedcentral.com/articles/10.1186/s13321-024-00865-6)
-  [GitHub Repository: PUResNetV2.0](https://github.com/jivankandel/PUResNetV2.0)
+- [Research Article: PUResNetV2.0](https://jcheminf.biomedcentral.com/articles/10.1186/s13321-024-00865-6)
+- [GitHub Repository: PUResNetV2.0](https://github.com/jivankandel/PUResNetV2.0)
     - Tags: Ligand Binding Site Prediction, Protein Structure, Sparse Representation
 
 # List of all projects
